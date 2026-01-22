@@ -1,0 +1,2 @@
+tr -s ' ' '\n' < words.txt | sort | uniq -c | sort -nr | awk '{print $2, $1}'
+ the above is itself capable to run whole program but you want explanation go to readme file
